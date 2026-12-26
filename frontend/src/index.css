@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: #ffffff;
+    color: #0f172a;
+  }
+}
+
+.gradient-navy-indigo {
+  background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 55%, #4338ca 100%);
+}
+
+.gradient-subtle {
+  background: linear-gradient(180deg, #f8fafc 0%, #eef2ff 100%);
+}
